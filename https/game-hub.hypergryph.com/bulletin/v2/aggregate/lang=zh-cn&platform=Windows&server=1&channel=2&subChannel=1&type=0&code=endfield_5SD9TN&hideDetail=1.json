@@ -9,8 +9,14 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:Windows:#DEFAULT:2:#DEFAULT:zh-cn",
-    "version": "6e87936ef53e231217c12eb527464bf3",
+    "version": "e6785eda52883c46460fabceeb61357d",
     "onlineList": [
+      {
+        "cid": "5400",
+        "version": 1795749230,
+        "needRedDot": false,
+        "needPopup": false
+      },
       {
         "cid": "3924",
         "version": 1795692300,
@@ -169,8 +175,20 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1795752000,
+    "updatedAt": 1795842000,
     "list": [
+      {
+        "cid": "5400",
+        "type": 0,
+        "tab": "news",
+        "orderType": 0,
+        "orderWeight": 1,
+        "displayType": "picture",
+        "startAt": 1795842000,
+        "focus": 0,
+        "extraData": {},
+        "title": "2027终末回响\\n售票即将开启"
+      },
       {
         "cid": "3924",
         "type": 0,

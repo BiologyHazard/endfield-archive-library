@@ -9,8 +9,14 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:iOS:#DEFAULT:1:#DEFAULT:zh-cn",
-    "version": "965ffd1a6ba659e1aaaaa9ecbcb8f125",
+    "version": "39a517ed2356fd567e08212fcd50ab50",
     "onlineList": [
+      {
+        "cid": "5400",
+        "version": 1795749230,
+        "needRedDot": false,
+        "needPopup": false
+      },
       {
         "cid": "3924",
         "version": 1795692300,
@@ -193,8 +199,27 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1795766400,
+    "updatedAt": 1795842000,
     "list": [
+      {
+        "cid": "5400",
+        "type": 0,
+        "tab": "news",
+        "orderType": 0,
+        "orderWeight": 1,
+        "displayType": "picture",
+        "startAt": 1795842000,
+        "focus": 0,
+        "extraData": {},
+        "title": "2027终末回响\\n售票即将开启",
+        "header": "",
+        "jumpButton": null,
+        "data": {
+          "url": "https://web.hycdn.cn/upload/image/20261127/32e7a7ad4cf381b377886845c94fc6b3.png",
+          "link": "https://endfield.hypergryph.com/special/echoes-2027",
+          "linkType": 1
+        }
+      },
       {
         "cid": "3924",
         "type": 0,
