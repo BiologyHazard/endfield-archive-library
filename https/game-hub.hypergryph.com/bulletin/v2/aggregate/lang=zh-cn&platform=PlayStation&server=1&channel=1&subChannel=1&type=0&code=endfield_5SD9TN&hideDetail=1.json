@@ -9,12 +9,12 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:PlayStation:#DEFAULT:1:#DEFAULT:zh-cn",
-    "version": "52519966c351d9d5e89e164eef5bbb6a",
+    "version": "9d16d6da07a190fd2c62085e2c27d94a",
     "onlineList": [
       {
-        "cid": "5400",
-        "version": 1795749230,
-        "needRedDot": false,
+        "cid": "1258",
+        "version": 1795847343,
+        "needRedDot": true,
         "needPopup": false
       },
       {
@@ -163,19 +163,18 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1795842000,
+    "updatedAt": 1795950000,
     "list": [
       {
-        "cid": "5400",
+        "cid": "1258",
         "type": 0,
         "tab": "news",
         "orderType": 0,
         "orderWeight": 1,
         "displayType": "picture",
-        "startAt": 1795842000,
+        "startAt": 1795950000,
         "focus": 0,
-        "extraData": {},
-        "title": "2027终末回响\\n售票即将开启"
+        "title": "2027终末回响\\n售票现已开启"
       },
       {
         "cid": "3924",

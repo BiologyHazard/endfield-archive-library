@@ -1,0 +1,25 @@
+{
+  "code": 0,
+  "data": {
+    "cid": "1258",
+    "type": 0,
+    "tab": "news",
+    "orderType": 0,
+    "orderWeight": 1,
+    "displayType": "picture",
+    "focus": 0,
+    "startAt": 1795950000,
+    "title": "2027终末回响\\n售票现已开启",
+    "header": "",
+    "jumpButton": null,
+    "data": {
+      "url": "https://web.hycdn.cn/upload/image/20261127/7176f84f8b2c743ee4ff2d58e79c3728.png",
+      "link": "https://endfield.hypergryph.com/special/echoes-2027",
+      "linkType": 1
+    },
+    "needRedDot": true,
+    "needPopup": false,
+    "version": 1795847343
+  },
+  "msg": ""
+}
