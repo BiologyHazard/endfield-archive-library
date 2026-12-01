@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:PlayStation:#DEFAULT:1:#DEFAULT:zh-cn",
-    "version": "9d16d6da07a190fd2c62085e2c27d94a",
+    "version": "4904dd296baedfea6974498fcf274766",
     "onlineList": [
       {
         "cid": "1258",
@@ -108,6 +108,12 @@
         "needPopup": false
       },
       {
+        "cid": "4593",
+        "version": 1795519990,
+        "needRedDot": true,
+        "needPopup": false
+      },
+      {
         "cid": "8835",
         "version": 1795520208,
         "needRedDot": true,
@@ -163,7 +169,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1795950000,
+    "updatedAt": 1796097600,
     "list": [
       {
         "cid": "1258",
@@ -342,6 +348,17 @@
         "startAt": 1795561200,
         "focus": 0,
         "title": "重构寻访\\n重构申领"
+      },
+      {
+        "cid": "4593",
+        "type": 0,
+        "tab": "events",
+        "orderType": 1,
+        "orderWeight": 4,
+        "displayType": "rich_text",
+        "startAt": 1796097600,
+        "focus": 0,
+        "title": "影拓丰碑\\n系列更新"
       },
       {
         "cid": "8835",

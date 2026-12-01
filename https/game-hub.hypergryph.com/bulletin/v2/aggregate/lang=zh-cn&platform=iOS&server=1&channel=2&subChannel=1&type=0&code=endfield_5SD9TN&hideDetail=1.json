@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:iOS:#DEFAULT:2:#DEFAULT:zh-cn",
-    "version": "c894620ea8167f9eb59c424b3b221316",
+    "version": "970fab2e34e909c889ee76d1dd7d50ff",
     "onlineList": [
       {
         "cid": "1258",
@@ -120,6 +120,12 @@
         "needPopup": false
       },
       {
+        "cid": "4593",
+        "version": 1795519990,
+        "needRedDot": true,
+        "needPopup": false
+      },
+      {
         "cid": "8835",
         "version": 1795520208,
         "needRedDot": true,
@@ -175,7 +181,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1795950000,
+    "updatedAt": 1796097600,
     "list": [
       {
         "cid": "1258",
@@ -376,6 +382,17 @@
         "startAt": 1795561200,
         "focus": 0,
         "title": "重构寻访\\n重构申领"
+      },
+      {
+        "cid": "4593",
+        "type": 0,
+        "tab": "events",
+        "orderType": 1,
+        "orderWeight": 4,
+        "displayType": "rich_text",
+        "startAt": 1796097600,
+        "focus": 0,
+        "title": "影拓丰碑\\n系列更新"
       },
       {
         "cid": "8835",
