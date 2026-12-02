@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:Android:#DEFAULT:1:#DEFAULT:zh-cn",
-    "version": "e3ccc47f0d9cc822e6784b9f8d8685af",
+    "version": "924f3f6787f104aef23f20deffe8e03c",
     "onlineList": [
       {
         "cid": "1258",
@@ -38,6 +38,12 @@
       {
         "cid": "5404",
         "version": 1795013470,
+        "needRedDot": true,
+        "needPopup": false
+      },
+      {
+        "cid": "0682",
+        "version": 1796179217,
         "needRedDot": true,
         "needPopup": false
       },
@@ -205,7 +211,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1796097600,
+    "updatedAt": 1796184000,
     "list": [
       {
         "cid": "1258",
@@ -262,6 +268,17 @@
         "startAt": 1795013400,
         "focus": 0,
         "title": "特别答谢\\n致管理员"
+      },
+      {
+        "cid": "0682",
+        "type": 0,
+        "tab": "news",
+        "orderType": 1,
+        "orderWeight": 1,
+        "displayType": "picture",
+        "startAt": 1796184000,
+        "focus": 0,
+        "title": "森空岛\\n12月签到开启"
       },
       {
         "cid": "9768",
