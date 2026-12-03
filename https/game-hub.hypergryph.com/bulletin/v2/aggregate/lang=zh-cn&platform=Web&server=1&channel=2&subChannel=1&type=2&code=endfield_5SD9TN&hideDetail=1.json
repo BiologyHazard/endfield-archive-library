@@ -9,11 +9,17 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "2:Web:#DEFAULT:2:#DEFAULT:zh-cn",
-    "version": "1f0f3ca2113f0b02305832077a8f116b",
+    "version": "cacc88d897c5b2f86056496d875ff19f",
     "onlineList": [
       {
         "cid": "1360",
         "version": 1783924245,
+        "needRedDot": true,
+        "needPopup": false
+      },
+      {
+        "cid": "9767",
+        "version": 1796292477,
         "needRedDot": true,
         "needPopup": false
       },
@@ -49,7 +55,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1795644000,
+    "updatedAt": 1796292478,
     "list": [
       {
         "cid": "1360",
@@ -61,6 +67,17 @@
         "startAt": 1784156400,
         "focus": 0,
         "title": "公平运营声明"
+      },
+      {
+        "cid": "9767",
+        "type": 2,
+        "tab": "cloud",
+        "orderType": 0,
+        "orderWeight": 2,
+        "displayType": "rich_text",
+        "startAt": 1796292000,
+        "focus": 0,
+        "title": "更新修复说明"
       },
       {
         "cid": "7177",

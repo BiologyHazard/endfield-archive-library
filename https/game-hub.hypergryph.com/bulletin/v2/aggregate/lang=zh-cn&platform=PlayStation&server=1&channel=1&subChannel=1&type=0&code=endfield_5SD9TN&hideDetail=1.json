@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:PlayStation:#DEFAULT:1:#DEFAULT:zh-cn",
-    "version": "4904dd296baedfea6974498fcf274766",
+    "version": "4aab1d852d3c9ca4c938874b29573736",
     "onlineList": [
       {
         "cid": "1258",
@@ -39,6 +39,12 @@
         "cid": "5404",
         "version": 1795013470,
         "needRedDot": true,
+        "needPopup": false
+      },
+      {
+        "cid": "6340",
+        "version": 1796287629,
+        "needRedDot": false,
         "needPopup": false
       },
       {
@@ -169,7 +175,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1796097600,
+    "updatedAt": 1796287630,
     "list": [
       {
         "cid": "1258",
@@ -226,6 +232,17 @@
         "startAt": 1795013400,
         "focus": 0,
         "title": "特别答谢\\n致管理员"
+      },
+      {
+        "cid": "6340",
+        "type": 0,
+        "tab": "updates",
+        "orderType": 1,
+        "orderWeight": 1,
+        "displayType": "rich_text",
+        "startAt": 1795573800,
+        "focus": 0,
+        "title": "已知问题说明"
       },
       {
         "cid": "5402",

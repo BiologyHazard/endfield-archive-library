@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:Windows:#DEFAULT:2:#DEFAULT:zh-cn",
-    "version": "c0b706ec0a3228b273a691e12187007c",
+    "version": "fb9868701b56b686b95597617a52d8a7",
     "onlineList": [
       {
         "cid": "1258",
@@ -51,6 +51,12 @@
         "cid": "3925",
         "version": 1795522831,
         "needRedDot": true,
+        "needPopup": false
+      },
+      {
+        "cid": "6340",
+        "version": 1796287629,
+        "needRedDot": false,
         "needPopup": false
       },
       {
@@ -181,7 +187,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1796097600,
+    "updatedAt": 1796287630,
     "list": [
       {
         "cid": "1258",
@@ -260,6 +266,17 @@
         "startAt": 1795579200,
         "focus": 0,
         "title": "完成高校认证\\n领专属福利"
+      },
+      {
+        "cid": "6340",
+        "type": 0,
+        "tab": "updates",
+        "orderType": 1,
+        "orderWeight": 1,
+        "displayType": "rich_text",
+        "startAt": 1795573800,
+        "focus": 0,
+        "title": "已知问题说明"
       },
       {
         "cid": "5402",
