@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:Android:#DEFAULT:1:#DEFAULT:zh-cn",
-    "version": "e27f4698cb9f380f5fc24c708d88af9c",
+    "version": "20befc6d1968a58cd4f2a9436110c16a",
     "onlineList": [
       {
         "cid": "1258",
@@ -25,7 +25,7 @@
       },
       {
         "cid": "8834",
-        "version": 1795661647,
+        "version": 1796390872,
         "needRedDot": true,
         "needPopup": false
       },
@@ -211,7 +211,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1796356800,
+    "updatedAt": 1796390873,
     "list": [
       {
         "cid": "1258",

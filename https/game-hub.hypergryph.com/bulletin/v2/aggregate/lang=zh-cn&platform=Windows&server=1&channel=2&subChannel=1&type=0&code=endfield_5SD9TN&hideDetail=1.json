@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:Windows:#DEFAULT:2:#DEFAULT:zh-cn",
-    "version": "5b5c712f31cc2cc5393b246053529be1",
+    "version": "9ff4790ef0062c7235ed3585fb2b807b",
     "onlineList": [
       {
         "cid": "1258",
@@ -25,7 +25,7 @@
       },
       {
         "cid": "8834",
-        "version": 1795661647,
+        "version": 1796390872,
         "needRedDot": true,
         "needPopup": false
       },
@@ -181,7 +181,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1796356800,
+    "updatedAt": 1796390873,
     "list": [
       {
         "cid": "1258",

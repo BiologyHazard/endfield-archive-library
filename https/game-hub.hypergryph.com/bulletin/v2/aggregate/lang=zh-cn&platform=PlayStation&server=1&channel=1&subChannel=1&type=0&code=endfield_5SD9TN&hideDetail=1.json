@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:PlayStation:#DEFAULT:1:#DEFAULT:zh-cn",
-    "version": "4ff760c8a27620051995a2944fa2c9ef",
+    "version": "2f72f0201dfc97c35623b5e02e2a754c",
     "onlineList": [
       {
         "cid": "1258",
@@ -25,7 +25,7 @@
       },
       {
         "cid": "8834",
-        "version": 1795661647,
+        "version": 1796390872,
         "needRedDot": true,
         "needPopup": false
       },
@@ -169,7 +169,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1796356800,
+    "updatedAt": 1796390873,
     "list": [
       {
         "cid": "1258",

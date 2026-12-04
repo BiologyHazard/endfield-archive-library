@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:Web:#DEFAULT:1:#DEFAULT:zh-cn",
-    "version": "b974860045db236352be8b484527d4e4",
+    "version": "816de295e6590bf1c079e6ce22e39bde",
     "onlineList": [
       {
         "cid": "1258",
@@ -25,7 +25,7 @@
       },
       {
         "cid": "8834",
-        "version": 1795661647,
+        "version": 1796390872,
         "needRedDot": true,
         "needPopup": false
       },
@@ -211,7 +211,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1796356800,
+    "updatedAt": 1796390873,
     "list": [
       {
         "cid": "1258",

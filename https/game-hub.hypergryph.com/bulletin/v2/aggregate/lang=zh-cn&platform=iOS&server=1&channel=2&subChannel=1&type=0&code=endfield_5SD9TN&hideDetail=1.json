@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:iOS:#DEFAULT:2:#DEFAULT:zh-cn",
-    "version": "c43224c1a42f35aa2caf5055424d8b31",
+    "version": "e55c98c9ca15f861ad83b2716a798940",
     "onlineList": [
       {
         "cid": "1258",
@@ -25,7 +25,7 @@
       },
       {
         "cid": "8834",
-        "version": 1795661647,
+        "version": 1796390872,
         "needRedDot": true,
         "needPopup": false
       },
@@ -181,7 +181,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1796356800,
+    "updatedAt": 1796390873,
     "list": [
       {
         "cid": "1258",
