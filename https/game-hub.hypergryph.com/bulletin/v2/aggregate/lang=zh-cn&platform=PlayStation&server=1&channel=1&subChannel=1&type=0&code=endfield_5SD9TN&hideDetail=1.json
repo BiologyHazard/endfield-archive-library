@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:PlayStation:#DEFAULT:1:#DEFAULT:zh-cn",
-    "version": "4aab1d852d3c9ca4c938874b29573736",
+    "version": "4ff760c8a27620051995a2944fa2c9ef",
     "onlineList": [
       {
         "cid": "1258",
@@ -20,12 +20,6 @@
       {
         "cid": "3924",
         "version": 1795692300,
-        "needRedDot": true,
-        "needPopup": false
-      },
-      {
-        "cid": "7175",
-        "version": 1795749238,
         "needRedDot": true,
         "needPopup": false
       },
@@ -175,7 +169,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1796287630,
+    "updatedAt": 1796356800,
     "list": [
       {
         "cid": "1258",
@@ -198,17 +192,6 @@
         "startAt": 1795752000,
         "focus": 0,
         "title": "终末地？\\n肿么滴！"
-      },
-      {
-        "cid": "7175",
-        "type": 0,
-        "tab": "news",
-        "orderType": 0,
-        "orderWeight": 1,
-        "displayType": "picture",
-        "startAt": 1795752000,
-        "focus": 0,
-        "title": "2027终末回响\\n情报公开"
       },
       {
         "cid": "8834",
