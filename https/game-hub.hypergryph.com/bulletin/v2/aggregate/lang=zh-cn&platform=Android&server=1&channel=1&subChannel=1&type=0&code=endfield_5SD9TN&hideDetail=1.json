@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:Android:#DEFAULT:1:#DEFAULT:zh-cn",
-    "version": "20befc6d1968a58cd4f2a9436110c16a",
+    "version": "c0b07a7048d73952e02f913b9d60d658",
     "onlineList": [
       {
         "cid": "1258",
@@ -150,6 +150,12 @@
         "needPopup": false
       },
       {
+        "cid": "0684",
+        "version": 1795520176,
+        "needRedDot": true,
+        "needPopup": false
+      },
+      {
         "cid": "4593",
         "version": 1795519990,
         "needRedDot": true,
@@ -211,7 +217,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1796390873,
+    "updatedAt": 1796702400,
     "list": [
       {
         "cid": "1258",
@@ -468,6 +474,17 @@
         "startAt": 1795561200,
         "focus": 0,
         "title": "重构寻访\\n重构申领"
+      },
+      {
+        "cid": "0684",
+        "type": 0,
+        "tab": "events",
+        "orderType": 1,
+        "orderWeight": 4,
+        "displayType": "rich_text",
+        "startAt": 1796702400,
+        "focus": 0,
+        "title": "理智补给"
       },
       {
         "cid": "4593",
