@@ -37,15 +37,15 @@
         "brief": "亲爱的管理员：这里是《明日方舟：终末地》项目组。用晦而明，万物将新。《明日方舟：终末地》新版本「穿越甚大蘑境与你相逢」将于2026年11月25日开启。通过本期研发通讯，我们将为管理员介绍即将在此版本中"
       },
       {
-        "cid": "0419",
+        "cid": "3899",
         "tab": "notices",
-        "sticky": true,
-        "title": "特别答谢 | 致管理员的谢礼",
+        "sticky": false,
+        "title": "感恩答谢 | 致管理员的谢礼",
         "author": "",
-        "displayTime": 1795013400,
-        "cover": "https://web.hycdn.cn/upload/image/20261118/9d84a6bf24eafa32cf7cb473fe497a09.png",
+        "displayTime": 1796958180,
+        "cover": "https://web.hycdn.cn/upload/image/20261211/4af26fbd8a3601d832a70f7c0573b72f.jpg",
         "extraCover": "",
-        "brief": "亲爱的管理员：衷心感谢管理员一直以来的陪伴与支持！《明日方舟：终末地》荣获【Google Play 2026 年度最佳游戏】及【Google Play 2026 年度最佳剧情游戏】奖项。同时，也获得了"
+        "brief": "亲爱的管理员：衷心感谢管理员一直以来的陪伴与支持！《明日方舟：终末地》近期在全球范围内获得了多项荣誉奖项：·【PlayStation® Partner Awards 2026 PARTNER AWAR"
       },
       {
         "cid": "2644",
@@ -116,6 +116,6 @@
     ],
     "current": 1,
     "pageSize": 10,
-    "total": 120
+    "total": 121
   }
 }

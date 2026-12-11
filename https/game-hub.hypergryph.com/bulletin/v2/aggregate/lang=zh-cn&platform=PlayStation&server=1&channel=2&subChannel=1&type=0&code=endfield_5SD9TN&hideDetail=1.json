@@ -9,8 +9,14 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:PlayStation:#DEFAULT:2:#DEFAULT:zh-cn",
-    "version": "b712bf69e21bc9a271c3925545dadfaa",
+    "version": "d177cf324f806b43d0db223c56324eb2",
     "onlineList": [
+      {
+        "cid": "2015",
+        "version": 1796958150,
+        "needRedDot": true,
+        "needPopup": false
+      },
       {
         "cid": "1258",
         "version": 1795847343,
@@ -169,8 +175,19 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1796702400,
+    "updatedAt": 1796958151,
     "list": [
+      {
+        "cid": "2015",
+        "type": 0,
+        "tab": "events",
+        "orderType": 0,
+        "orderWeight": 1,
+        "displayType": "rich_text",
+        "startAt": 1796947200,
+        "focus": 1,
+        "title": "感恩答谢\\n致管理员"
+      },
       {
         "cid": "1258",
         "type": 0,

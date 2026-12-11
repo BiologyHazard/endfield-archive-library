@@ -15,6 +15,17 @@
         "brief": "「穿越甚大蘑境与你相逢」新版本导览专题网页已上线。一站式查阅新版本内容，浏览即可领取【嵌晶玉】×1000、【折金票】×10000、【初级认知载体】×8、【武器检查套组】×4。领取时间：2026/11/"
       },
       {
+        "cid": "0419",
+        "tab": "notices",
+        "sticky": false,
+        "title": "特别答谢 | 致管理员的谢礼",
+        "author": "",
+        "displayTime": 1795013400,
+        "cover": "https://web.hycdn.cn/upload/image/20261118/9d84a6bf24eafa32cf7cb473fe497a09.png",
+        "extraCover": "",
+        "brief": "亲爱的管理员：衷心感谢管理员一直以来的陪伴与支持！《明日方舟：终末地》荣获【Google Play 2026 年度最佳游戏】及【Google Play 2026 年度最佳剧情游戏】奖项。同时，也获得了"
+      },
+      {
         "cid": "5971",
         "tab": "notices",
         "sticky": false,
@@ -101,21 +112,10 @@
         "cover": "https://web.hycdn.cn/upload/image/20261012/f291d4fa4b4eee233750c100db6545c3.jpg",
         "extraCover": "",
         "brief": "亲爱的管理员：《明日方舟：终末地》「丹青渡」版本预下载现已开启，管理员可提前下载PC端、移动端及PlayStation®5的部分游戏资源，在版本更新维护结束后，更快地进入游戏。此外，我们计划将于202"
-      },
-      {
-        "cid": "9339",
-        "tab": "notices",
-        "sticky": false,
-        "title": "【2026年10月08日】封禁处理公示",
-        "author": "",
-        "displayTime": 1791464400,
-        "cover": "",
-        "extraCover": "",
-        "brief": "亲爱的管理员：\n感谢您对《明日方舟：终末地》的关注与支持。自游戏正式运营以来，我们一直致力于维护绿色、公平的游戏环境。拒绝容忍使用外挂、第三方工具以及任何不正当方式破坏游戏公平性等行为。对此行为也将进"
       }
     ],
     "current": 2,
     "pageSize": 10,
-    "total": 120
+    "total": 121
   }
 }

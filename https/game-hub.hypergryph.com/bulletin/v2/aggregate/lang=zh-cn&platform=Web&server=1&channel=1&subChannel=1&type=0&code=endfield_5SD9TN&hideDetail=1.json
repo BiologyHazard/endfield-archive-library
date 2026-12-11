@@ -9,8 +9,14 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:Web:#DEFAULT:1:#DEFAULT:zh-cn",
-    "version": "a0bc9948104cdc82f65dc3f0b99b536a",
+    "version": "ee38f210778bbae6f4d548804bb88835",
     "onlineList": [
+      {
+        "cid": "2015",
+        "version": 1796958150,
+        "needRedDot": true,
+        "needPopup": false
+      },
       {
         "cid": "1258",
         "version": 1795847343,
@@ -217,8 +223,19 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1796702400,
+    "updatedAt": 1796958151,
     "list": [
+      {
+        "cid": "2015",
+        "type": 0,
+        "tab": "events",
+        "orderType": 0,
+        "orderWeight": 1,
+        "displayType": "rich_text",
+        "startAt": 1796947200,
+        "focus": 1,
+        "title": "感恩答谢\\n致管理员"
+      },
       {
         "cid": "1258",
         "type": 0,

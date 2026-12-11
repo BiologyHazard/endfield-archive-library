@@ -9,8 +9,14 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:Android:#DEFAULT:2:#DEFAULT:zh-cn",
-    "version": "3cf9a41d3c7b94f558103d0738ce5c0d",
+    "version": "b1fcb995d3568682ff8e0382380ec8f1",
     "onlineList": [
+      {
+        "cid": "2015",
+        "version": 1796958150,
+        "needRedDot": true,
+        "needPopup": false
+      },
       {
         "cid": "1258",
         "version": 1795847343,
@@ -187,8 +193,19 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1796702400,
+    "updatedAt": 1796958151,
     "list": [
+      {
+        "cid": "2015",
+        "type": 0,
+        "tab": "events",
+        "orderType": 0,
+        "orderWeight": 1,
+        "displayType": "rich_text",
+        "startAt": 1796947200,
+        "focus": 1,
+        "title": "感恩答谢\\n致管理员"
+      },
       {
         "cid": "1258",
         "type": 0,
