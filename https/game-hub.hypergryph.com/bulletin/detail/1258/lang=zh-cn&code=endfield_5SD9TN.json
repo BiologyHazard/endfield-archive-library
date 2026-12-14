@@ -8,10 +8,15 @@
     "orderWeight": 1,
     "displayType": "picture",
     "focus": 0,
+    "extraData": {},
     "startAt": 1795950000,
     "title": "2027终末回响\\n售票现已开启",
     "header": "",
-    "jumpButton": null,
+    "jumpButton": {
+      "link": "",
+      "text": "",
+      "linkType": 1
+    },
     "data": {
       "url": "https://web.hycdn.cn/upload/image/20261127/7176f84f8b2c743ee4ff2d58e79c3728.png",
       "link": "https://endfield.hypergryph.com/special/echoes-2027",

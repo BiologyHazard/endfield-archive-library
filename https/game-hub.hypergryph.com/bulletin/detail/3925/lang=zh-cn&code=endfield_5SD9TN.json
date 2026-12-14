@@ -11,7 +11,11 @@
     "startAt": 1795579200,
     "title": "完成高校认证\\n领专属福利",
     "header": "",
-    "jumpButton": null,
+    "jumpButton": {
+      "link": "",
+      "text": "",
+      "linkType": 1
+    },
     "data": {
       "url": "https://web.hycdn.cn/upload/image/20261124/2161f9558b9a31038c39b7931355790d.png",
       "link": "https://endfield.hypergryph.com/activity/campus-auth/?source_from=game&u8_token={u8_token}&server={server}",

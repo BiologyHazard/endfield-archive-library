@@ -11,7 +11,11 @@
     "startAt": 1795561200,
     "title": "新版本\\n日历",
     "header": "「穿越甚大蘑境与你相逢」版本日历",
-    "jumpButton": null,
+    "jumpButton": {
+      "link": "",
+      "text": "",
+      "linkType": 1
+    },
     "data": {
       "html": "<p></p><img src=\"https://web.hycdn.cn/upload/image/20261124/d7adc085a638c01190724641a5389581.png\" data-width=\"1920\" data-height=\"3220\"><p></p>",
       "linkType": 1

@@ -4,12 +4,12 @@
     "topicCid": "0092",
     "type": 0,
     "platform": "Windows",
-    "server": "#DEFAULT",
+    "server": "1",
     "channel": "2",
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
-    "key": "0:Windows:#DEFAULT:2:#DEFAULT:zh-cn",
-    "version": "e88f5c05715062df5ceafbbb762c651b",
+    "key": "0:Windows:1:2:#DEFAULT:zh-cn",
+    "version": "991bd6d22b51683efc3553edc773e5e3",
     "onlineList": [
       {
         "cid": "2015",
@@ -38,6 +38,12 @@
       {
         "cid": "5404",
         "version": 1795013470,
+        "needRedDot": true,
+        "needPopup": false
+      },
+      {
+        "cid": "4590",
+        "version": 1797081472,
         "needRedDot": true,
         "needPopup": false
       },
@@ -193,7 +199,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1796958151,
+    "updatedAt": 1797220800,
     "list": [
       {
         "cid": "2015",
@@ -215,6 +221,7 @@
         "displayType": "picture",
         "startAt": 1795950000,
         "focus": 0,
+        "extraData": {},
         "title": "2027终末回响\\n售票现已开启"
       },
       {
@@ -250,6 +257,17 @@
         "startAt": 1795013400,
         "focus": 0,
         "title": "特别答谢\\n致管理员"
+      },
+      {
+        "cid": "4590",
+        "type": 0,
+        "tab": "events",
+        "orderType": 1,
+        "orderWeight": 1,
+        "displayType": "rich_text",
+        "startAt": 1797220800,
+        "focus": 0,
+        "title": "行军者的报到"
       },
       {
         "cid": "4592",
