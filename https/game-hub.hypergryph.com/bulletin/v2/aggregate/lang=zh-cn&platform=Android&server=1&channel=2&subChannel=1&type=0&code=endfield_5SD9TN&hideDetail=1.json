@@ -9,17 +9,17 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:Android:1:2:#DEFAULT:zh-cn",
-    "version": "db3225d8563905afd34e8da2de261313",
+    "version": "7645295d71e046a7e6b59e150ad74681",
     "onlineList": [
       {
-        "cid": "2015",
-        "version": 1796958150,
+        "cid": "8832",
+        "version": 1797243568,
         "needRedDot": true,
         "needPopup": false
       },
       {
-        "cid": "1258",
-        "version": 1795847343,
+        "cid": "2015",
+        "version": 1796958150,
         "needRedDot": true,
         "needPopup": false
       },
@@ -104,6 +104,18 @@
       {
         "cid": "3926",
         "version": 1795572136,
+        "needRedDot": true,
+        "needPopup": false
+      },
+      {
+        "cid": "5409",
+        "version": 1797081693,
+        "needRedDot": true,
+        "needPopup": false
+      },
+      {
+        "cid": "1256",
+        "version": 1797319617,
         "needRedDot": true,
         "needPopup": false
       },
@@ -199,8 +211,19 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1797220800,
+    "updatedAt": 1797319618,
     "list": [
+      {
+        "cid": "8832",
+        "type": 0,
+        "tab": "news",
+        "orderType": 0,
+        "orderWeight": 1,
+        "displayType": "picture",
+        "startAt": 1797242700,
+        "focus": 0,
+        "title": "2027终末回响\\n第二轮售票情报"
+      },
       {
         "cid": "2015",
         "type": 0,
@@ -211,18 +234,6 @@
         "startAt": 1796947200,
         "focus": 1,
         "title": "感恩答谢\\n致管理员"
-      },
-      {
-        "cid": "1258",
-        "type": 0,
-        "tab": "news",
-        "orderType": 0,
-        "orderWeight": 1,
-        "displayType": "picture",
-        "startAt": 1795950000,
-        "focus": 0,
-        "extraData": {},
-        "title": "2027终末回响\\n售票现已开启"
       },
       {
         "cid": "3924",
@@ -379,6 +390,28 @@
         "focus": 0,
         "extraData": {},
         "title": "锻砧、行囊与蜜糖\\n特许寻访"
+      },
+      {
+        "cid": "5409",
+        "type": 0,
+        "tab": "events",
+        "orderType": 1,
+        "orderWeight": 3,
+        "displayType": "rich_text",
+        "startAt": 1797310800,
+        "focus": 0,
+        "title": "方兴！\\n竞技大会！"
+      },
+      {
+        "cid": "1256",
+        "type": 0,
+        "tab": "events",
+        "orderType": 1,
+        "orderWeight": 3,
+        "displayType": "rich_text",
+        "startAt": 1797307200,
+        "focus": 0,
+        "title": "“幸运萝卜”\\n的妙趣游乐"
       },
       {
         "cid": "1250",
