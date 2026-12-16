@@ -205,10 +205,11 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1797393600,
+    "updatedAt": 1797409401,
     "list": [
       {
         "cid": "1257",
+        "format": "list",
         "type": 0,
         "tab": "news",
         "orderType": 0,
@@ -231,6 +232,7 @@
       },
       {
         "cid": "2015",
+        "format": "list",
         "type": 0,
         "tab": "events",
         "orderType": 0,
@@ -252,6 +254,7 @@
       },
       {
         "cid": "3924",
+        "format": "list",
         "type": 0,
         "tab": "news",
         "orderType": 0,
@@ -274,6 +277,7 @@
       },
       {
         "cid": "8834",
+        "format": "list",
         "type": 0,
         "tab": "updates",
         "orderType": 0,
@@ -296,6 +300,7 @@
       },
       {
         "cid": "5404",
+        "format": "list",
         "type": 0,
         "tab": "events",
         "orderType": 0,
@@ -317,6 +322,7 @@
       },
       {
         "cid": "4590",
+        "format": "list",
         "type": 0,
         "tab": "events",
         "orderType": 1,
@@ -338,6 +344,7 @@
       },
       {
         "cid": "4592",
+        "format": "list",
         "type": 0,
         "tab": "news",
         "orderType": 1,
@@ -359,6 +366,7 @@
       },
       {
         "cid": "3925",
+        "format": "list",
         "type": 0,
         "tab": "news",
         "orderType": 1,
@@ -381,6 +389,7 @@
       },
       {
         "cid": "6340",
+        "format": "list",
         "type": 0,
         "tab": "updates",
         "orderType": 1,
@@ -402,6 +411,7 @@
       },
       {
         "cid": "5402",
+        "format": "list",
         "type": 0,
         "tab": "updates",
         "orderType": 1,
@@ -423,6 +433,7 @@
       },
       {
         "cid": "5401",
+        "format": "list",
         "type": 0,
         "tab": "events",
         "orderType": 1,
@@ -444,6 +455,7 @@
       },
       {
         "cid": "3927",
+        "format": "list",
         "type": 0,
         "tab": "news",
         "orderType": 1,
@@ -466,6 +478,7 @@
       },
       {
         "cid": "7178",
+        "format": "list",
         "type": 0,
         "tab": "events",
         "orderType": 1,
@@ -487,6 +500,7 @@
       },
       {
         "cid": "1392",
+        "format": "list",
         "type": 0,
         "tab": "news",
         "orderType": 1,
@@ -509,6 +523,7 @@
       },
       {
         "cid": "7174",
+        "format": "list",
         "type": 0,
         "tab": "events",
         "orderType": 1,
@@ -530,6 +545,7 @@
       },
       {
         "cid": "3923",
+        "format": "list",
         "type": 0,
         "tab": "updates",
         "orderType": 1,
@@ -551,6 +567,7 @@
       },
       {
         "cid": "9769",
+        "format": "list",
         "type": 0,
         "tab": "updates",
         "orderType": 1,
@@ -572,6 +589,7 @@
       },
       {
         "cid": "3926",
+        "format": "list",
         "type": 0,
         "tab": "events",
         "orderType": 1,
@@ -594,6 +612,7 @@
       },
       {
         "cid": "5409",
+        "format": "list",
         "type": 0,
         "tab": "events",
         "orderType": 1,
@@ -615,6 +634,7 @@
       },
       {
         "cid": "1256",
+        "format": "list",
         "type": 0,
         "tab": "events",
         "orderType": 1,
@@ -636,6 +656,7 @@
       },
       {
         "cid": "1250",
+        "format": "list",
         "type": 0,
         "tab": "updates",
         "orderType": 1,
@@ -657,6 +678,7 @@
       },
       {
         "cid": "0685",
+        "format": "list",
         "type": 0,
         "tab": "events",
         "orderType": 1,
@@ -678,6 +700,7 @@
       },
       {
         "cid": "4594",
+        "format": "list",
         "type": 0,
         "tab": "events",
         "orderType": 1,
@@ -699,6 +722,7 @@
       },
       {
         "cid": "4593",
+        "format": "list",
         "type": 0,
         "tab": "events",
         "orderType": 1,
@@ -720,6 +744,7 @@
       },
       {
         "cid": "8835",
+        "format": "list",
         "type": 0,
         "tab": "events",
         "orderType": 1,
@@ -741,6 +766,7 @@
       },
       {
         "cid": "1251",
+        "format": "list",
         "type": 0,
         "tab": "events",
         "orderType": 1,
@@ -762,6 +788,7 @@
       },
       {
         "cid": "6432",
+        "format": "list",
         "type": 0,
         "tab": "updates",
         "orderType": 1,
@@ -783,6 +810,7 @@
       },
       {
         "cid": "8957",
+        "format": "list",
         "type": 0,
         "tab": "updates",
         "orderType": 1,
@@ -804,6 +832,7 @@
       },
       {
         "cid": "6431",
+        "format": "list",
         "type": 0,
         "tab": "updates",
         "orderType": 1,
@@ -825,6 +854,7 @@
       },
       {
         "cid": "7200",
+        "format": "list",
         "type": 0,
         "tab": "updates",
         "orderType": 2,
@@ -846,6 +876,7 @@
       },
       {
         "cid": "7201",
+        "format": "list",
         "type": 0,
         "tab": "updates",
         "orderType": 2,
@@ -867,6 +898,7 @@
       },
       {
         "cid": "8976",
+        "format": "list",
         "type": 0,
         "tab": "updates",
         "orderType": 2,

@@ -49,10 +49,11 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1795644000,
+    "updatedAt": 1797409401,
     "list": [
       {
         "cid": "1360",
+        "format": "list",
         "type": 2,
         "tab": "updates",
         "orderType": 0,
@@ -70,6 +71,7 @@
       },
       {
         "cid": "7177",
+        "format": "list",
         "type": 2,
         "tab": "cloud",
         "orderType": 1,
@@ -87,6 +89,7 @@
       },
       {
         "cid": "5519",
+        "format": "list",
         "type": 2,
         "tab": "updates",
         "orderType": 1,
@@ -104,6 +107,7 @@
       },
       {
         "cid": "3036",
+        "format": "list",
         "type": 2,
         "tab": "cloud",
         "orderType": 1,
@@ -122,6 +126,7 @@
       },
       {
         "cid": "9851",
+        "format": "list",
         "type": 2,
         "tab": "cloud",
         "orderType": 1,
@@ -140,6 +145,7 @@
       },
       {
         "cid": "4603",
+        "format": "list",
         "type": 2,
         "tab": "cloud",
         "orderType": 2,
