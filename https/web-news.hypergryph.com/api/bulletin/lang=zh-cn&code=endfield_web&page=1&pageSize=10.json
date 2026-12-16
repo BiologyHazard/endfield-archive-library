@@ -37,15 +37,26 @@
         "brief": "亲爱的管理员：这里是《明日方舟：终末地》项目组。用晦而明，万物将新。《明日方舟：终末地》新版本「穿越甚大蘑境与你相逢」将于2026年11月25日开启。通过本期研发通讯，我们将为管理员介绍即将在此版本中"
       },
       {
-        "cid": "5978",
+        "cid": "9322",
         "tab": "news",
         "sticky": false,
-        "title": "2027终末回响-镌宇留声 第二轮售票将于12月15日19:00正式开启",
+        "title": "2027终末回响-镌宇留声 第二轮售票现已开启",
         "author": "",
-        "displayTime": 1797589200,
-        "cover": "https://web.hycdn.cn/upload/image/20261214/e00345475df4d746a890338995c183e7.png",
+        "displayTime": 1797332400,
+        "cover": "https://web.hycdn.cn/upload/image/20261214/7c6356581901a6bd6c2711a21481e39b.png",
         "extraCover": "",
-        "brief": "【2027终末回响-镌宇留声】第二轮售票将于12月15日19:00正式开启更多详情"
+        "brief": "【2027终末回响-镌宇留声】 第二轮售票现已开启更多详情"
+      },
+      {
+        "cid": "7200",
+        "tab": "notices",
+        "sticky": false,
+        "title": "「绯红瑰宝」重构寻访1与「赤獠申领」重构申领1开放",
+        "author": "",
+        "displayTime": 1797330600,
+        "cover": "https://web.hycdn.cn/upload/image/20261212/99c55f1a468e645d0a686dffe32b762e.jpg",
+        "extraCover": "",
+        "brief": "亲爱的管理员：「绯红瑰宝」重构寻访1开放期间，6星干员【洛茜】获取概率提升！「赤獠申领」重构申领1开放期间，6星武器【狼之绯（单手剑）】获取概率提升！▼//开放时间2026/12/16 12:00（服"
       },
       {
         "cid": "3899",
@@ -101,21 +112,10 @@
         "cover": "https://web.hycdn.cn/upload/image/20261120/c43775332a44d73a4b2fe51484291215.jpg",
         "extraCover": "",
         "brief": "亲爱的管理员：《明日方舟：终末地》「穿越甚大蘑境与你相逢」版本预下载现已开启，管理员可提前下载PC端、移动端及PlayStation®5的部分游戏资源，在版本更新维护结束后，更快地进入游戏。此外，我们"
-      },
-      {
-        "cid": "1156",
-        "tab": "news",
-        "sticky": false,
-        "title": "【游戏工具】智能推荐功能全新上线！",
-        "author": "",
-        "displayTime": 1795320000,
-        "cover": "https://web.hycdn.cn/upload/image/20261120/0f835da8c6ef995b2017c7df5b21a740.jpg",
-        "extraCover": "",
-        "brief": "【配队推荐&养成建议】工具新增【智能推荐】功能，为管理员量身打造个性配队与养成路线！>>>点击前往《明日方舟：终末地》配队工具<<<"
       }
     ],
     "current": 1,
     "pageSize": 10,
-    "total": 121
+    "total": 122
   }
 }

@@ -1,0 +1,29 @@
+{
+  "code": 0,
+  "data": {
+    "cid": "1257",
+    "type": 0,
+    "tab": "news",
+    "orderType": 0,
+    "orderWeight": 1,
+    "displayType": "picture",
+    "focus": 0,
+    "startAt": 1797332400,
+    "title": "2027终末回响\\n第二轮售票现已开启",
+    "header": "",
+    "jumpButton": {
+      "link": "",
+      "text": "",
+      "linkType": 1
+    },
+    "data": {
+      "url": "https://web.hycdn.cn/upload/image/20261214/8d43b89dfadf5c004a6829d355bd8dff.png",
+      "link": "https://endfield.hypergryph.com/special/echoes-2027",
+      "linkType": 1
+    },
+    "needRedDot": true,
+    "needPopup": false,
+    "version": 1797243720
+  },
+  "msg": ""
+}

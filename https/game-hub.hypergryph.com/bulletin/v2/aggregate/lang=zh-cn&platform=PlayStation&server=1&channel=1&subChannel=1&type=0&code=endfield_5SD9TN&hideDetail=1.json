@@ -9,11 +9,11 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:PlayStation:1:1:#DEFAULT:zh-cn",
-    "version": "c096c70fe7f1b0e93595c1ac63ba2e7e",
+    "version": "04024148f14cfec124963a974a960aff",
     "onlineList": [
       {
-        "cid": "8832",
-        "version": 1797243568,
+        "cid": "1257",
+        "version": 1797243720,
         "needRedDot": true,
         "needPopup": false
       },
@@ -84,6 +84,18 @@
         "needPopup": false
       },
       {
+        "cid": "7174",
+        "version": 1797081343,
+        "needRedDot": true,
+        "needPopup": false
+      },
+      {
+        "cid": "3923",
+        "version": 1797319387,
+        "needRedDot": true,
+        "needPopup": false
+      },
+      {
         "cid": "9769",
         "version": 1795524248,
         "needRedDot": true,
@@ -126,18 +138,6 @@
         "needPopup": false
       },
       {
-        "cid": "8837",
-        "version": 1795520323,
-        "needRedDot": true,
-        "needPopup": false
-      },
-      {
-        "cid": "0684",
-        "version": 1795520176,
-        "needRedDot": true,
-        "needPopup": false
-      },
-      {
         "cid": "4593",
         "version": 1795519990,
         "needRedDot": true,
@@ -152,12 +152,6 @@
       {
         "cid": "1251",
         "version": 1795520292,
-        "needRedDot": true,
-        "needPopup": false
-      },
-      {
-        "cid": "2018",
-        "version": 1795524211,
         "needRedDot": true,
         "needPopup": false
       },
@@ -199,18 +193,18 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1797319618,
+    "updatedAt": 1797393600,
     "list": [
       {
-        "cid": "8832",
+        "cid": "1257",
         "type": 0,
         "tab": "news",
         "orderType": 0,
         "orderWeight": 1,
         "displayType": "picture",
-        "startAt": 1797242700,
+        "startAt": 1797332400,
         "focus": 0,
-        "title": "2027终末回响\\n第二轮售票情报"
+        "title": "2027终末回响\\n第二轮售票现已开启"
       },
       {
         "cid": "2015",
@@ -335,6 +329,28 @@
         "title": "游戏工具指南"
       },
       {
+        "cid": "7174",
+        "type": 0,
+        "tab": "events",
+        "orderType": 1,
+        "orderWeight": 2,
+        "displayType": "rich_text",
+        "startAt": 1797330600,
+        "focus": 0,
+        "title": "重构寻访\\n重构申领"
+      },
+      {
+        "cid": "3923",
+        "type": 0,
+        "tab": "updates",
+        "orderType": 1,
+        "orderWeight": 2,
+        "displayType": "rich_text",
+        "startAt": 1797328800,
+        "focus": 0,
+        "title": "战争回响\\n警觉赛季"
+      },
+      {
         "cid": "9769",
         "type": 0,
         "tab": "updates",
@@ -413,28 +429,6 @@
         "title": "恣游申领"
       },
       {
-        "cid": "8837",
-        "type": 0,
-        "tab": "events",
-        "orderType": 1,
-        "orderWeight": 3,
-        "displayType": "rich_text",
-        "startAt": 1795561200,
-        "focus": 0,
-        "title": "重构寻访\\n重构申领"
-      },
-      {
-        "cid": "0684",
-        "type": 0,
-        "tab": "events",
-        "orderType": 1,
-        "orderWeight": 4,
-        "displayType": "rich_text",
-        "startAt": 1796702400,
-        "focus": 0,
-        "title": "理智补给"
-      },
-      {
         "cid": "4593",
         "type": 0,
         "tab": "events",
@@ -466,17 +460,6 @@
         "startAt": 1795561200,
         "focus": 0,
         "title": "蘑菇！蕈类！真菌！"
-      },
-      {
-        "cid": "2018",
-        "type": 0,
-        "tab": "updates",
-        "orderType": 1,
-        "orderWeight": 4,
-        "displayType": "rich_text",
-        "startAt": 1795561200,
-        "focus": 0,
-        "title": "战争回响\\n游离赛季"
       },
       {
         "cid": "6432",
