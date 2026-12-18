@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:PlayStation:1:2:#DEFAULT:zh-cn",
-    "version": "30770f83b870b3b7592aff428d886f51",
+    "version": "f16ccc766bfabe76cfa09f88ed182be2",
     "onlineList": [
       {
         "cid": "1257",
@@ -20,12 +20,6 @@
       {
         "cid": "2015",
         "version": 1796958150,
-        "needRedDot": true,
-        "needPopup": false
-      },
-      {
-        "cid": "3924",
-        "version": 1795692300,
         "needRedDot": true,
         "needPopup": false
       },
@@ -187,7 +181,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1797409401,
+    "updatedAt": 1797609540,
     "list": [
       {
         "cid": "1257",
@@ -212,18 +206,6 @@
         "startAt": 1796947200,
         "focus": 1,
         "title": "感恩答谢\\n致管理员"
-      },
-      {
-        "cid": "3924",
-        "format": "list",
-        "type": 0,
-        "tab": "news",
-        "orderType": 0,
-        "orderWeight": 1,
-        "displayType": "picture",
-        "startAt": 1795752000,
-        "focus": 0,
-        "title": "终末地？\\n肿么滴！"
       },
       {
         "cid": "8834",
