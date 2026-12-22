@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:Windows:#DEFAULT:2:#DEFAULT:zh-cn",
-    "version": "7feefbc293c3de19f86846e9b474321d",
+    "version": "76f6ca5c26edbd81b0c94ccd5d9a1848",
     "onlineList": [
       {
         "cid": "1257",
@@ -150,12 +150,6 @@
         "needPopup": false
       },
       {
-        "cid": "4593",
-        "version": 1795519990,
-        "needRedDot": true,
-        "needPopup": false
-      },
-      {
         "cid": "8835",
         "version": 1795520208,
         "needRedDot": true,
@@ -205,7 +199,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1797912000,
+    "updatedAt": 1797969600,
     "list": [
       {
         "cid": "1257",
@@ -484,18 +478,6 @@
         "startAt": 1795561200,
         "focus": 0,
         "title": "恣游申领"
-      },
-      {
-        "cid": "4593",
-        "format": "list",
-        "type": 0,
-        "tab": "events",
-        "orderType": 1,
-        "orderWeight": 4,
-        "displayType": "rich_text",
-        "startAt": 1796097600,
-        "focus": 0,
-        "title": "影拓丰碑\\n系列更新"
       },
       {
         "cid": "8835",
