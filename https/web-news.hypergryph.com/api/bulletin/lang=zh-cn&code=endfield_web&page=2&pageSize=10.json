@@ -4,6 +4,17 @@
   "data": {
     "list": [
       {
+        "cid": "9324",
+        "tab": "notices",
+        "sticky": false,
+        "title": "「穿越甚大蘑境与你相逢」版本预下载与更新预告",
+        "author": "",
+        "displayTime": 1795406400,
+        "cover": "https://web.hycdn.cn/upload/image/20261120/c43775332a44d73a4b2fe51484291215.jpg",
+        "extraCover": "",
+        "brief": "亲爱的管理员：《明日方舟：终末地》「穿越甚大蘑境与你相逢」版本预下载现已开启，管理员可提前下载PC端、移动端及PlayStation®5的部分游戏资源，在版本更新维护结束后，更快地进入游戏。此外，我们"
+      },
+      {
         "cid": "1156",
         "tab": "news",
         "sticky": false,
@@ -101,21 +112,10 @@
         "cover": "https://web.hycdn.cn/upload/image/20261014/99c531d923bee42bb2ed79ef35d0d27b.png",
         "extraCover": "",
         "brief": "亲爱的管理员：「篆玉申领」开放期间，6星武器【玉中身（双手剑）】获取概率提升！▼//「篆玉申领」· 开放时间：「丹青渡」版本更新后开启，于3次「特许寻访」后结束（从「万物更新」起计算）· 开放条件：完"
-      },
-      {
-        "cid": "8548",
-        "tab": "notices",
-        "sticky": false,
-        "title": "「万物更新」特许寻访说明",
-        "author": "",
-        "displayTime": 1791972000,
-        "cover": "https://web.hycdn.cn/upload/image/20261014/ea5e9b86b1d09c120af154b818aaf60e.jpg",
-        "extraCover": "",
-        "brief": "亲爱的管理员：「万物更新」特许寻访开放期间，6星干员【祀】获取概率提升！「万物有灵」限时签到活动同步开放，累计签到可获得【万物有灵寻访凭证】×5等奖励，还可在【集成配额交易】中进行【万物有灵寻访凭证】"
       }
     ],
     "current": 2,
     "pageSize": 10,
-    "total": 122
+    "total": 123
   }
 }

@@ -12,11 +12,7 @@
     "startAt": 1769040000,
     "title": "关注社媒领奖励",
     "header": "",
-    "jumpButton": {
-      "link": "",
-      "text": "",
-      "linkType": 1
-    },
+    "jumpButton": null,
     "data": {
       "url": "https://web.hycdn.cn/upload/image/20260121/528a5c2a39687aaa0e15ef79c8e879f9.jpg",
       "link": "https://ef-webview.hypergryph.com/act/social-media?u8_token={u8_token}&server={server}",

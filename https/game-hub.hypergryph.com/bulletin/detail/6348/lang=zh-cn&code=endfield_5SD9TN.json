@@ -1,0 +1,25 @@
+{
+  "code": 0,
+  "data": {
+    "cid": "6348",
+    "format": "list",
+    "type": 0,
+    "tab": "events",
+    "orderType": 1,
+    "orderWeight": 3,
+    "displayType": "rich_text",
+    "focus": 0,
+    "startAt": 1797912000,
+    "title": "分拣吧！管礼员",
+    "header": "「分拣吧！管礼员」趣味活动说明",
+    "jumpButton": null,
+    "data": {
+      "html": "<img src=\"https://web.hycdn.cn/upload/image/20261212/6b8b8dc248e3bdf2b6bbd5e35afe9aee.jpg\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(31, 35, 41);\">▼//活动时间</span></p><p><span style=\"color: rgb(31, 35, 41);\">2026/12/23 12:00（服务器时间） - 版本更新维护前</span></p><p></p><p><span style=\"color: rgb(31, 35, 41);\">▼//活动奖励</span></p><p><span style=\"color: rgb(31, 35, 41);\">活动期间完成任务，可获得【嵌晶玉】【折金票】活动奖励。</span></p><p></p><p><span style=\"color: rgb(31, 35, 41);\">▼//参与条件</span></p><p><span style=\"color: rgb(31, 35, 41);\">完成主线任务「第一章 - 进程Ⅰ - 基地解围」</span></p><p></p><p><span style=\"color: rgb(31, 35, 41);\">▼//活动说明</span></p><p><span style=\"color: rgb(31, 35, 41);\">· 前往活动页面，对传送带上的礼盒进行分拣，体验不同关卡，领取丰厚奖励。</span></p><p></p><p><span style=\"color: rgb(31, 35, 41);\">※ 更多详细说明，请前往网页内查看。</span></p>",
+      "linkType": 1
+    },
+    "needRedDot": true,
+    "needPopup": false,
+    "version": 1797319315
+  },
+  "msg": ""
+}

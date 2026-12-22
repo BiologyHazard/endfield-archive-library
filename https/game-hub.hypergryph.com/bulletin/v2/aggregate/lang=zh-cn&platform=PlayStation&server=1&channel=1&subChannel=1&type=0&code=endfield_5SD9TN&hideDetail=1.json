@@ -4,12 +4,12 @@
     "topicCid": "0092",
     "type": 0,
     "platform": "PlayStation",
-    "server": "1",
+    "server": "#DEFAULT",
     "channel": "1",
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
-    "key": "0:PlayStation:1:1:#DEFAULT:zh-cn",
-    "version": "944d8153cc823c41ad47677a746323fd",
+    "key": "0:PlayStation:#DEFAULT:1:#DEFAULT:zh-cn",
+    "version": "e7789d7798c984e03326040191004562",
     "onlineList": [
       {
         "cid": "1257",
@@ -102,6 +102,12 @@
         "needPopup": false
       },
       {
+        "cid": "6348",
+        "version": 1797319315,
+        "needRedDot": true,
+        "needPopup": false
+      },
+      {
         "cid": "5409",
         "version": 1797081693,
         "needRedDot": true,
@@ -187,7 +193,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1797609540,
+    "updatedAt": 1797912000,
     "list": [
       {
         "cid": "1257",
@@ -370,6 +376,18 @@
         "focus": 0,
         "extraData": {},
         "title": "锻砧、行囊与蜜糖\\n特许寻访"
+      },
+      {
+        "cid": "6348",
+        "format": "list",
+        "type": 0,
+        "tab": "events",
+        "orderType": 1,
+        "orderWeight": 3,
+        "displayType": "rich_text",
+        "startAt": 1797912000,
+        "focus": 0,
+        "title": "分拣吧！管礼员"
       },
       {
         "cid": "5409",
