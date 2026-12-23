@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:PlayStation:#DEFAULT:2:#DEFAULT:zh-cn",
-    "version": "0c31a87a69573ca08aa05d2d5da21fae",
+    "version": "8de7580f8b6576a4f0c39d8c9e8c1971",
     "onlineList": [
       {
         "cid": "1257",
@@ -72,6 +72,12 @@
         "needPopup": false
       },
       {
+        "cid": "3921",
+        "version": 1797994449,
+        "needRedDot": true,
+        "needPopup": false
+      },
+      {
         "cid": "7174",
         "version": 1797081343,
         "needRedDot": true,
@@ -86,12 +92,6 @@
       {
         "cid": "9769",
         "version": 1795524248,
-        "needRedDot": true,
-        "needPopup": false
-      },
-      {
-        "cid": "3926",
-        "version": 1795572136,
         "needRedDot": true,
         "needPopup": false
       },
@@ -126,20 +126,8 @@
         "needPopup": false
       },
       {
-        "cid": "4594",
-        "version": 1795520237,
-        "needRedDot": true,
-        "needPopup": false
-      },
-      {
         "cid": "8835",
         "version": 1795520208,
-        "needRedDot": true,
-        "needPopup": false
-      },
-      {
-        "cid": "1251",
-        "version": 1795520292,
         "needRedDot": true,
         "needPopup": false
       },
@@ -181,7 +169,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1797969600,
+    "updatedAt": 1797998400,
     "list": [
       {
         "cid": "1257",
@@ -305,6 +293,18 @@
         "title": "新版本导览"
       },
       {
+        "cid": "3921",
+        "format": "list",
+        "type": 0,
+        "tab": "updates",
+        "orderType": 1,
+        "orderWeight": 2,
+        "displayType": "rich_text",
+        "startAt": 1797994800,
+        "focus": 0,
+        "title": "版本调研问卷"
+      },
+      {
         "cid": "7174",
         "format": "list",
         "type": 0,
@@ -339,19 +339,6 @@
         "startAt": 1795561200,
         "focus": 0,
         "title": "协议通行证\\n蘑境"
-      },
-      {
-        "cid": "3926",
-        "format": "list",
-        "type": 0,
-        "tab": "events",
-        "orderType": 1,
-        "orderWeight": 2,
-        "displayType": "rich_text",
-        "startAt": 1795561200,
-        "focus": 0,
-        "extraData": {},
-        "title": "锻砧、行囊与蜜糖\\n特许寻访"
       },
       {
         "cid": "6348",
@@ -414,18 +401,6 @@
         "title": "阵列建设：旧伤弥合"
       },
       {
-        "cid": "4594",
-        "format": "list",
-        "type": 0,
-        "tab": "events",
-        "orderType": 1,
-        "orderWeight": 3,
-        "displayType": "rich_text",
-        "startAt": 1795561200,
-        "focus": 0,
-        "title": "恣游申领"
-      },
-      {
         "cid": "8835",
         "format": "list",
         "type": 0,
@@ -436,18 +411,6 @@
         "startAt": 1795561200,
         "focus": 0,
         "title": "蜜饼是我的祈愿"
-      },
-      {
-        "cid": "1251",
-        "format": "list",
-        "type": 0,
-        "tab": "events",
-        "orderType": 1,
-        "orderWeight": 4,
-        "displayType": "rich_text",
-        "startAt": 1795561200,
-        "focus": 0,
-        "title": "蘑菇！蕈类！真菌！"
       },
       {
         "cid": "6432",
