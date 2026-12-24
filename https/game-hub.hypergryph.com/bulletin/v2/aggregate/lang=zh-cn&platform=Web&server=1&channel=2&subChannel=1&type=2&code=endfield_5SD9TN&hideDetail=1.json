@@ -9,14 +9,8 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "2:Web:#DEFAULT:2:#DEFAULT:zh-cn",
-    "version": "2dde105a7faa9a78070766d6a15eaf31",
+    "version": "cacc88d897c5b2f86056496d875ff19f",
     "onlineList": [
-      {
-        "cid": "0681",
-        "version": 1796627341,
-        "needRedDot": true,
-        "needPopup": false
-      },
       {
         "cid": "1360",
         "version": 1783924245,
@@ -61,20 +55,8 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1797409401,
+    "updatedAt": 1798081555,
     "list": [
-      {
-        "cid": "0681",
-        "format": "list",
-        "type": 2,
-        "tab": "cloud",
-        "orderType": 0,
-        "orderWeight": 1,
-        "displayType": "rich_text",
-        "startAt": 1796627700,
-        "focus": 0,
-        "title": "已知问题说明"
-      },
       {
         "cid": "1360",
         "format": "list",
