@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:PlayStation:#DEFAULT:1:#DEFAULT:zh-cn",
-    "version": "1b6d7ef916e1bb1abcfd5077e7a34328",
+    "version": "436f19ef142d1d721d4399454215e0ac",
     "onlineList": [
       {
         "cid": "1257",
@@ -102,6 +102,12 @@
         "needPopup": false
       },
       {
+        "cid": "9765",
+        "version": 1797994540,
+        "needRedDot": true,
+        "needPopup": false
+      },
+      {
         "cid": "6348",
         "version": 1797319315,
         "needRedDot": true,
@@ -175,7 +181,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1797998400,
+    "updatedAt": 1798254000,
     "list": [
       {
         "cid": "1257",
@@ -357,6 +363,18 @@
         "startAt": 1795561200,
         "focus": 0,
         "title": "协议通行证\\n蘑境"
+      },
+      {
+        "cid": "9765",
+        "format": "list",
+        "type": 0,
+        "tab": "events",
+        "orderType": 1,
+        "orderWeight": 3,
+        "displayType": "rich_text",
+        "startAt": 1798254000,
+        "focus": 0,
+        "title": "密境行者\\n空间组更新"
       },
       {
         "cid": "6348",

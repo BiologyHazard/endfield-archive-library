@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:Web:#DEFAULT:1:#DEFAULT:zh-cn",
-    "version": "1dfacdb744ba94aced29589b4778ff26",
+    "version": "c6d3f3336c8117f78cb12cee5820aaf1",
     "onlineList": [
       {
         "cid": "1257",
@@ -138,6 +138,12 @@
         "needPopup": false
       },
       {
+        "cid": "9765",
+        "version": 1797994540,
+        "needRedDot": true,
+        "needPopup": false
+      },
+      {
         "cid": "6348",
         "version": 1797319315,
         "needRedDot": true,
@@ -211,7 +217,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1798127940,
+    "updatedAt": 1798254000,
     "list": [
       {
         "cid": "1257",
@@ -466,6 +472,18 @@
         "startAt": 1795561200,
         "focus": 0,
         "title": "协议通行证\\n蘑境"
+      },
+      {
+        "cid": "9765",
+        "format": "list",
+        "type": 0,
+        "tab": "events",
+        "orderType": 1,
+        "orderWeight": 3,
+        "displayType": "rich_text",
+        "startAt": 1798254000,
+        "focus": 0,
+        "title": "密境行者\\n空间组更新"
       },
       {
         "cid": "6348",
