@@ -1,0 +1,25 @@
+{
+  "code": 0,
+  "data": {
+    "cid": "2006",
+    "format": "list",
+    "type": 0,
+    "tab": "events",
+    "orderType": 1,
+    "orderWeight": 1,
+    "displayType": "rich_text",
+    "focus": 0,
+    "startAt": 1798548900,
+    "title": "新版本导览",
+    "header": "「苍白的终结者」新版本导览上线丨预约并浏览即可领嵌晶玉×2000！",
+    "jumpButton": null,
+    "data": {
+      "html": "<img src=\"https://web.hycdn.cn/upload/image/20261228/51765ce4ede9820d8345d99c4ca48b8b.png\" data-width=\"1650\" data-height=\"300\"><p>「苍白的终结者」新版本导览专题网页已上线。预约并浏览新版本内容，共可领取【嵌晶玉】×2000、【折金票】×10000、【初级认知载体】×8、【武器检查套组】×4。</p><p>预约及奖励领取时间：2026/12/29 - 2027/01/07 04:00（UTC+8）</p><p></p><p>▼//网页入口链接</p><p>管理员可通过下方链接进入新版本导览专题网页。</p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://endfield.hypergryph.com/version_briefing/latest?u8_token={u8_token}&amp;server={server}\">点击前往</a></p><p></p><p>▼//奖励领取条件</p><p>在新版本导览专题网页中登录游戏账号，并在《明日方舟：终末地》内创建角色。</p><p></p><p>▼//奖励领取说明</p><p>版本预约奖励：在预约时间内点击页面内的【立即预约】，预约成功后发放【嵌晶玉】×500，「苍白的终结者」版本更新后发放剩余的【嵌晶玉】×500。 超过预约期限后，预约页面将下线，无法再进行预约及获取当期预约奖励。</p><p>页面浏览奖励：在预约时间内浏览新版本内容，点击页面内的【领取奖励】即可领取。超过领取期限后，将无法领取当期奖励。</p><p>成功预约或领取浏览奖励后，相应奖励将发放至当前登录账号的游戏内邮箱；同一期新版本导览的各项奖励，每个游戏账号仅可获取一次。</p><p></p><p>※ 更多详细说明，请前往网页内查看。</p>",
+      "linkType": 1
+    },
+    "needRedDot": true,
+    "needPopup": false,
+    "version": 1798469436
+  },
+  "msg": ""
+}

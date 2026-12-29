@@ -4,6 +4,17 @@
   "data": {
     "list": [
       {
+        "cid": "7212",
+        "tab": "notices",
+        "sticky": false,
+        "title": "「篆玉申领」限时特卖说明",
+        "author": "",
+        "displayTime": 1791973800,
+        "cover": "https://web.hycdn.cn/upload/image/20261014/99c531d923bee42bb2ed79ef35d0d27b.png",
+        "extraCover": "",
+        "brief": "亲爱的管理员：「篆玉申领」开放期间，6星武器【玉中身（双手剑）】获取概率提升！▼//「篆玉申领」· 开放时间：「丹青渡」版本更新后开启，于3次「特许寻访」后结束（从「万物更新」起计算）· 开放条件：完"
+      },
+      {
         "cid": "8548",
         "tab": "notices",
         "sticky": false,
@@ -101,21 +112,10 @@
         "cover": "https://web.hycdn.cn/upload/image/20260901/08f343f9381e539b259d5be5adfbd22d.jpg",
         "extraCover": "",
         "brief": "穿过雪与雾，进入幽暗深林和漫长的梦。亲爱的管理员：欢迎来到全新版本「雪凇幽梦」！▼//更新维护及补偿说明■ 更新维护时间2026/09/02 06:00 - 2026/09/02 12:00（UTC+"
-      },
-      {
-        "cid": "5989",
-        "tab": "notices",
-        "sticky": false,
-        "title": "「幽寒申领」限时特卖说明",
-        "author": "",
-        "displayTime": 1788237000,
-        "cover": "https://web.hycdn.cn/upload/image/20260824/cef20234897aeaa49849fd86d06e04a7.jpg",
-        "extraCover": "",
-        "brief": "亲爱的管理员：「幽寒申领」开放期间，6星武器【寒夜幽影（施术单元）】获取概率提升！▼//「幽寒申领」· 开放时间：「雪凇幽梦」版本更新后开启，于3次「特许寻访」后结束（从「冬猎」起计算）· 开放条件："
       }
     ],
     "current": 3,
     "pageSize": 10,
-    "total": 123
+    "total": 124
   }
 }

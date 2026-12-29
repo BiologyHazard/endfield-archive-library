@@ -9,14 +9,8 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "1:iOS:#DEFAULT:1:#DEFAULT:zh-cn",
-    "version": "e32a030de86e69c34d0fcf350f1bd8b2",
+    "version": "6ff6b970c6612db9b4b40d6516fd6e67",
     "onlineList": [
-      {
-        "cid": "7172",
-        "version": 1798451563,
-        "needRedDot": true,
-        "needPopup": true
-      },
       {
         "cid": "7176",
         "version": 1795519999,
@@ -49,20 +43,8 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1798509600,
+    "updatedAt": 1798548900,
     "list": [
-      {
-        "cid": "7172",
-        "format": "list",
-        "type": 1,
-        "tab": "updates",
-        "orderType": 0,
-        "orderWeight": 1,
-        "displayType": "rich_text",
-        "startAt": 1798509600,
-        "focus": 1,
-        "title": "闪断更新公告"
-      },
       {
         "cid": "7176",
         "format": "list",

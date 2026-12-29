@@ -4,6 +4,17 @@
   "data": {
     "list": [
       {
+        "cid": "8535",
+        "tab": "notices",
+        "sticky": false,
+        "title": "「锻砧、行囊与蜜糖」特许寻访说明",
+        "author": "",
+        "displayTime": 1795492800,
+        "cover": "https://web.hycdn.cn/upload/image/20261120/9adde3baf95bc9e82356706673ae2091.jpg",
+        "extraCover": "",
+        "brief": "亲爱的管理员：「锻砧、行囊与蜜糖」特许寻访开放期间，6星干员【小刻】获取概率提升！「漫野探奇」限时签到活动同步开放，累计签到可获得【漫野探奇寻访凭证】×5等奖励，还可在【集成配额交易】中进行【漫野探奇"
+      },
+      {
         "cid": "9324",
         "tab": "notices",
         "sticky": false,
@@ -101,21 +112,10 @@
         "cover": "https://web.hycdn.cn/upload/image/20261014/36c2e3fbd1f70b9a3402167ac404ea96.jpg",
         "extraCover": "",
         "brief": "秋景现，丹青垂，渡过千般崎岖，万种嶙峋。亲爱的管理员：欢迎来到全新版本「丹青渡」！▼//更新维护及补偿说明■ 更新维护时间2026/10/15 06:00 - 2026/10/15 12:00（UTC"
-      },
-      {
-        "cid": "7212",
-        "tab": "notices",
-        "sticky": false,
-        "title": "「篆玉申领」限时特卖说明",
-        "author": "",
-        "displayTime": 1791973800,
-        "cover": "https://web.hycdn.cn/upload/image/20261014/99c531d923bee42bb2ed79ef35d0d27b.png",
-        "extraCover": "",
-        "brief": "亲爱的管理员：「篆玉申领」开放期间，6星武器【玉中身（双手剑）】获取概率提升！▼//「篆玉申领」· 开放时间：「丹青渡」版本更新后开启，于3次「特许寻访」后结束（从「万物更新」起计算）· 开放条件：完"
       }
     ],
     "current": 2,
     "pageSize": 10,
-    "total": 123
+    "total": 124
   }
 }
