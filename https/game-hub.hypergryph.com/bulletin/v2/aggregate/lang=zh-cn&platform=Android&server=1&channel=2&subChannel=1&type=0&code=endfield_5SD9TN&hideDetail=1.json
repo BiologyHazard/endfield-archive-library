@@ -9,8 +9,14 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:Android:#DEFAULT:2:#DEFAULT:zh-cn",
-    "version": "3e672fc24af35b229e459b65697318e5",
+    "version": "993ad5c18d065e3ad7734f67355b23ae",
     "onlineList": [
+      {
+        "cid": "5407",
+        "version": 1798451626,
+        "needRedDot": false,
+        "needPopup": false
+      },
       {
         "cid": "1257",
         "version": 1797243720,
@@ -74,12 +80,6 @@
       {
         "cid": "3927",
         "version": 1795178336,
-        "needRedDot": true,
-        "needPopup": false
-      },
-      {
-        "cid": "7178",
-        "version": 1795172975,
         "needRedDot": true,
         "needPopup": false
       },
@@ -193,8 +193,20 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1798254000,
+    "updatedAt": 1798544050,
     "list": [
+      {
+        "cid": "5407",
+        "format": "list",
+        "type": 0,
+        "tab": "updates",
+        "orderType": 0,
+        "orderWeight": 1,
+        "displayType": "rich_text",
+        "startAt": 1798509600,
+        "focus": 1,
+        "title": "闪断更新公告"
+      },
       {
         "cid": "1257",
         "format": "list",
@@ -327,18 +339,6 @@
         "startAt": 1795320000,
         "focus": 0,
         "title": "智能推荐\\n功能上线"
-      },
-      {
-        "cid": "7178",
-        "format": "list",
-        "type": 0,
-        "tab": "events",
-        "orderType": 1,
-        "orderWeight": 1,
-        "displayType": "rich_text",
-        "startAt": 1795262400,
-        "focus": 0,
-        "title": "新版本导览"
       },
       {
         "cid": "1392",

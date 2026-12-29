@@ -9,8 +9,14 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "1:Android:#DEFAULT:2:#DEFAULT:zh-cn",
-    "version": "89727ccb4b22eb4296869c27bb7bae88",
+    "version": "a6c7b2c9597b787682c61944acbceef8",
     "onlineList": [
+      {
+        "cid": "7172",
+        "version": 1798451563,
+        "needRedDot": true,
+        "needPopup": true
+      },
       {
         "cid": "7176",
         "version": 1795519999,
@@ -43,8 +49,20 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1797409401,
+    "updatedAt": 1798509600,
     "list": [
+      {
+        "cid": "7172",
+        "format": "list",
+        "type": 1,
+        "tab": "updates",
+        "orderType": 0,
+        "orderWeight": 1,
+        "displayType": "rich_text",
+        "startAt": 1798509600,
+        "focus": 1,
+        "title": "闪断更新公告"
+      },
       {
         "cid": "7176",
         "format": "list",
