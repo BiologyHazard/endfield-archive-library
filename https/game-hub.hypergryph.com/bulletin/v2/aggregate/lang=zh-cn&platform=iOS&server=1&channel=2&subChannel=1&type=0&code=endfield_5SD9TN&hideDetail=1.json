@@ -9,14 +9,8 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:iOS:#DEFAULT:2:#DEFAULT:zh-cn",
-    "version": "a2fca844047d0334b4dd3b4dd13ab847",
+    "version": "2bbdf18a2cc00bf0d899ec400d7b6cf1",
     "onlineList": [
-      {
-        "cid": "1257",
-        "version": 1797243720,
-        "needRedDot": true,
-        "needPopup": false
-      },
       {
         "cid": "2015",
         "version": 1796958150,
@@ -96,6 +90,12 @@
         "needPopup": false
       },
       {
+        "cid": "8831",
+        "version": 1798187543,
+        "needRedDot": true,
+        "needPopup": false
+      },
+      {
         "cid": "3921",
         "version": 1797994449,
         "needRedDot": true,
@@ -116,6 +116,12 @@
       {
         "cid": "9769",
         "version": 1795524248,
+        "needRedDot": true,
+        "needPopup": false
+      },
+      {
+        "cid": "2014",
+        "version": 1797994577,
         "needRedDot": true,
         "needPopup": false
       },
@@ -199,20 +205,8 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1798550565,
+    "updatedAt": 1798603200,
     "list": [
-      {
-        "cid": "1257",
-        "format": "list",
-        "type": 0,
-        "tab": "news",
-        "orderType": 0,
-        "orderWeight": 1,
-        "displayType": "picture",
-        "startAt": 1797332400,
-        "focus": 0,
-        "title": "2027终末回响\\n第二轮售票现已开启"
-      },
       {
         "cid": "2015",
         "format": "list",
@@ -371,6 +365,18 @@
         "title": "关注社媒领奖励"
       },
       {
+        "cid": "8831",
+        "format": "list",
+        "type": 0,
+        "tab": "events",
+        "orderType": 1,
+        "orderWeight": 2,
+        "displayType": "rich_text",
+        "startAt": 1798601400,
+        "focus": 0,
+        "title": "苍白异动"
+      },
+      {
         "cid": "3921",
         "format": "list",
         "type": 0,
@@ -417,6 +423,18 @@
         "startAt": 1795561200,
         "focus": 0,
         "title": "协议通行证\\n蘑境"
+      },
+      {
+        "cid": "2014",
+        "format": "list",
+        "type": 0,
+        "tab": "events",
+        "orderType": 1,
+        "orderWeight": 3,
+        "displayType": "rich_text",
+        "startAt": 1798601400,
+        "focus": 0,
+        "title": "理智补给"
       },
       {
         "cid": "9765",
