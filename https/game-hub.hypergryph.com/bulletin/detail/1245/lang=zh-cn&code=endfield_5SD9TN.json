@@ -1,0 +1,26 @@
+{
+  "code": 0,
+  "data": {
+    "cid": "1245",
+    "format": "list",
+    "type": 0,
+    "tab": "news",
+    "orderType": 1,
+    "orderWeight": 1,
+    "displayType": "picture",
+    "focus": 0,
+    "startAt": 1798614000,
+    "title": "华法琳的工作日\\n活动开启！",
+    "header": "",
+    "jumpButton": null,
+    "data": {
+      "url": "https://web.hycdn.cn/upload/image/20261229/dca9eeea961108344ba91d9abfa39f70.jpg",
+      "link": "https://bbs.hycdn.cn/u-link/download.html?schema=skland%3A%2F%2Fweb%3Furl%3Dhttps%253A%252F%252Fact.skland.com%252Fmini-game%252Fworkday%253Fheader%253D0%2526c_c%253DGAME",
+      "linkType": 1
+    },
+    "needRedDot": true,
+    "needPopup": false,
+    "version": 1798513712
+  },
+  "msg": ""
+}

@@ -4,6 +4,17 @@
   "data": {
     "list": [
       {
+        "cid": "0415",
+        "tab": "news",
+        "sticky": true,
+        "title": "「苍白的终结者」版本研发通讯",
+        "author": "",
+        "displayTime": 1798597800,
+        "cover": "https://web.hycdn.cn/upload/image/20261229/af9e633df000bca90a6cbc2e6833b547.jpg",
+        "extraCover": "",
+        "brief": "亲爱的管理员：这里是《明日方舟：终末地》项目组。公测一周年将至，2.0版本「苍白的终结者」也将于2027年1月7日开启，旅程将在「白垩洲」地区迎来新的起点。通过本期研发通讯，我们将介绍新版本中即将上线"
+      },
+      {
         "cid": "5979",
         "tab": "notices",
         "sticky": true,
@@ -46,17 +57,6 @@
         "cover": "https://web.hycdn.cn/upload/image/20261221/bbe5d96ab2135af1082b40791cb20810.jpg",
         "extraCover": "",
         "brief": "「分拣吧！管礼员」趣味活动说明▼//活动时间2026/12/23 12:00（服务器时间） - 版本更新维护前▼//活动奖励活动期间完成任务，可获得【嵌晶玉】【折金票】活动奖励。▼//参与条件完成主线"
-      },
-      {
-        "cid": "9322",
-        "tab": "news",
-        "sticky": false,
-        "title": "2027终末回响-镌宇留声 第二轮售票现已开启",
-        "author": "",
-        "displayTime": 1797332400,
-        "cover": "https://web.hycdn.cn/upload/image/20261214/7c6356581901a6bd6c2711a21481e39b.png",
-        "extraCover": "",
-        "brief": "【2027终末回响-镌宇留声】 第二轮售票现已开启更多详情"
       },
       {
         "cid": "7200",
