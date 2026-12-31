@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:Android:#DEFAULT:2:#DEFAULT:zh-cn",
-    "version": "2bbdf18a2cc00bf0d899ec400d7b6cf1",
+    "version": "d4bd773719dc6f8a50f3fabccdf29789",
     "onlineList": [
       {
         "cid": "2015",
@@ -96,12 +96,6 @@
         "needPopup": false
       },
       {
-        "cid": "3921",
-        "version": 1797994449,
-        "needRedDot": true,
-        "needPopup": false
-      },
-      {
         "cid": "7174",
         "version": 1797081343,
         "needRedDot": true,
@@ -116,6 +110,12 @@
       {
         "cid": "9769",
         "version": 1795524248,
+        "needRedDot": true,
+        "needPopup": false
+      },
+      {
+        "cid": "5408",
+        "version": 1797994595,
         "needRedDot": true,
         "needPopup": false
       },
@@ -205,7 +205,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1798603200,
+    "updatedAt": 1798689600,
     "list": [
       {
         "cid": "2015",
@@ -377,18 +377,6 @@
         "title": "苍白异动"
       },
       {
-        "cid": "3921",
-        "format": "list",
-        "type": 0,
-        "tab": "updates",
-        "orderType": 1,
-        "orderWeight": 2,
-        "displayType": "rich_text",
-        "startAt": 1797994800,
-        "focus": 0,
-        "title": "版本调研问卷"
-      },
-      {
         "cid": "7174",
         "format": "list",
         "type": 0,
@@ -423,6 +411,18 @@
         "startAt": 1795561200,
         "focus": 0,
         "title": "协议通行证\\n蘑境"
+      },
+      {
+        "cid": "5408",
+        "format": "list",
+        "type": 0,
+        "tab": "events",
+        "orderType": 1,
+        "orderWeight": 3,
+        "displayType": "rich_text",
+        "startAt": 1798689600,
+        "focus": 0,
+        "title": "提速任务开启"
       },
       {
         "cid": "2014",
