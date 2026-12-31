@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:iOS:#DEFAULT:1:#DEFAULT:zh-cn",
-    "version": "56e8c76053c13d66c3eccfbd5817d699",
+    "version": "770b21b23d03dbab5178443fa841ab9b",
     "onlineList": [
       {
         "cid": "2015",
@@ -50,12 +50,6 @@
       {
         "cid": "4590",
         "version": 1797081472,
-        "needRedDot": true,
-        "needPopup": false
-      },
-      {
-        "cid": "0682",
-        "version": 1796179217,
         "needRedDot": true,
         "needPopup": false
       },
@@ -235,7 +229,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1798689600,
+    "updatedAt": 1798731000,
     "list": [
       {
         "cid": "2015",
@@ -321,19 +315,6 @@
         "startAt": 1797220800,
         "focus": 0,
         "title": "行军者的报到"
-      },
-      {
-        "cid": "0682",
-        "format": "list",
-        "type": 0,
-        "tab": "news",
-        "orderType": 1,
-        "orderWeight": 1,
-        "displayType": "picture",
-        "startAt": 1796184000,
-        "focus": 0,
-        "extraData": {},
-        "title": "森空岛\\n12月签到开启"
       },
       {
         "cid": "9768",
