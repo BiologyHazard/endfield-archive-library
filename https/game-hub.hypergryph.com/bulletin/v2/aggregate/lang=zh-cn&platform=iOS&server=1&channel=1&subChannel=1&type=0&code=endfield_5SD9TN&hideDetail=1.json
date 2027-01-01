@@ -9,7 +9,7 @@
     "subChannel": "#DEFAULT",
     "lang": "zh-cn",
     "key": "0:iOS:#DEFAULT:1:#DEFAULT:zh-cn",
-    "version": "770b21b23d03dbab5178443fa841ab9b",
+    "version": "8a06f12355a8bb1a8d3f976f972a9083",
     "onlineList": [
       {
         "cid": "2015",
@@ -26,6 +26,12 @@
       {
         "cid": "5404",
         "version": 1795013470,
+        "needRedDot": true,
+        "needPopup": false
+      },
+      {
+        "cid": "8820",
+        "version": 1798714247,
         "needRedDot": true,
         "needPopup": false
       },
@@ -229,7 +235,7 @@
       }
     ],
     "popupVersion": 0,
-    "updatedAt": 1798731000,
+    "updatedAt": 1798776000,
     "list": [
       {
         "cid": "2015",
@@ -267,6 +273,18 @@
         "startAt": 1795013400,
         "focus": 0,
         "title": "特别答谢\\n致管理员"
+      },
+      {
+        "cid": "8820",
+        "format": "list",
+        "type": 0,
+        "tab": "news",
+        "orderType": 1,
+        "orderWeight": 1,
+        "displayType": "picture",
+        "startAt": 1798776000,
+        "focus": 0,
+        "title": "「穿越甚大蘑境与\\n你相逢」开拓日志"
       },
       {
         "cid": "1245",
